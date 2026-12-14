@@ -1,4 +1,4 @@
-export const API_KEY = "AIzaSyC6CQWbEvLAW3AMm2tJ67OGjK2yM72z0pU";
+export const API_KEY = import.meta.env.VITE_APP_GEMINI_API_KEY ?? "";
 export const MODELS = {
   FLASH: "gemini-2.5-flash-preview-04-17",
   PRO: "gemini-1.5-pro-latest",
